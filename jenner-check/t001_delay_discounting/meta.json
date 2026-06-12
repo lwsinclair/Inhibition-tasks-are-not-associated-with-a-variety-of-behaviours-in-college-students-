@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_delay_discounting",
+  "source_file": "Processing/Delay Discounting/Form Code.sas",
+  "source_blob_sha": "433efd2e42dcdb5a3b1b1d9d96235a2eb01f6991",
+  "source_commit": "0fd86a02fc7a03daffc245b0e6ad5686f95a28f3",
+  "tier": "real_data",
+  "notes": "Delay Discounting data cleaning and ordinal binning pipeline. Absolute path rewritten to bundled CSV; =< operator normalized to <=; core PROC IMPORT, log transform, and ED50_ord binning logic preserved exactly."
+}

@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-12T06:12:21.109254+00:00",
+  "_captured_run_id": "r_019eba7564e773e3a214ad690c1bd205",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA WORK.Raven",
+    "NOTE: DATA elapsed:",
+    "NOTE: DATA Raven_Form",
+    "NOTE: DATA elapsed:"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

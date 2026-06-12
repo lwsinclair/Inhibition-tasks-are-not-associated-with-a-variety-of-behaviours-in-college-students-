@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-12T06:12:21.108575+00:00",
+  "_captured_run_id": "r_019eba75562d7742b7bc8d7822f5c071",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA WORK.DelDis",
+    "NOTE: DATA elapsed:",
+    "NOTE: DATA DelDis_Form",
+    "NOTE: DATA elapsed:"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

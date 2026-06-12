@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_raven_scoring",
+  "source_file": "Processing/Raven's/Form Code.sas",
+  "source_blob_sha": "0a4bdf9f4ff7a1b95d6cc4233d9457940b1e2111",
+  "source_commit": "0fd86a02fc7a03daffc245b0e6ad5686f95a28f3",
+  "tier": "real_data",
+  "notes": "Raven Standard Progressive Matrices scoring: item-by-item answer key, total score, ratio score (score/time), residualization of score on time via PROC REG OUTPUT. Absolute path rewritten to bundled 10-row synthetic sample matching the CSV schema."
+}

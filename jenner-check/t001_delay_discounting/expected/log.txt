@@ -1,0 +1,66 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA WORK.DelDis
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote WORK.DelDis (15 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA DelDis_Form
+
+
+NOTE: Read 15 rows from DelDis.
+NOTE: Wrote DelDis_Form (15 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA DelDis_Form
+
+
+NOTE: Read 15 rows from DelDis_Form.
+NOTE: Wrote DelDis_Form (15 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=DelDis_Form
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 15 rows from DelDis_Form.
+NOTE: Wrote DelDis_Form (15 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset DupList has 15 observations and 3 variables.
+NOTE: ODS plot written: freq_subject.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC PRINT data=DupList
+
+NOTE: DATA DelDis_Form
+
+
+NOTE: Read 15 rows from DelDis_Form.
+NOTE: Wrote DelDis_Form (15 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC UNIVARIATE
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_ed50_log.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: DATA DelDis_Form
+
+
+NOTE: Read 15 rows from DelDis_Form.
+NOTE: Wrote DelDis_Form (15 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_ed50_ord.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
